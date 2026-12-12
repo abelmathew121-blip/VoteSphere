@@ -1,0 +1,1 @@
+document.querySelectorAll('form[data-confirm]').forEach(form=>form.addEventListener('submit',e=>{if(!confirm(form.dataset.confirm||'Are you sure?'))e.preventDefault();}));
